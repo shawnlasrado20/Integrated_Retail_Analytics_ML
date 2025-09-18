@@ -1,1 +1,1 @@
-# Integrated_Retail_Analytics_ML
+# Integrated Retail Analytics ML
